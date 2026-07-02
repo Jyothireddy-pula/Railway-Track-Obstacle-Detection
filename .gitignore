@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDEs
+.vscode/
+.idea/
+
+# Models
+*.pt
+*.onnx
+*.weights
+
+# Videos / Data
+*.mp4
+*.avi
+*.jpg
+*.jpeg
+*.png
+debug_api.json
