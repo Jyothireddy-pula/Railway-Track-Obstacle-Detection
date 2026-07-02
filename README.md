@@ -15,8 +15,15 @@
 
 ## 📸 System Inference
 
-> **[TODO: Add your inference image here]**
-> *Replace this text with your image markdown: `![Inference Result](path/to/image.jpg)`*
+<img width="1536" height="846" alt="image" src="https://github.com/user-attachments/assets/61f5576d-03de-4505-a999-548d3b56c5ae" />
+
+<img width="1423" height="888" alt="image" src="https://github.com/user-attachments/assets/d7784b40-4b79-40a7-b915-4e4ea99b49d5" />
+
+<img width="1437" height="887" alt="image" src="https://github.com/user-attachments/assets/5fa68646-8215-4134-9292-0ca0ce800455" />
+
+
+
+
 
 ---
 
@@ -57,11 +64,11 @@ The pipeline is entirely modular and split into 5 core architectural components:
 
 The custom-trained YOLOv11s model for detecting **Fallen Trees** is available for download to use alongside the standard COCO model.
 
-<a href="URL_TO_YOUR_BEST_PT_FILE" target="_blank">
+<a href="https://drive.google.com/file/d/1YHbc3T2hafmxtfXd7ApFgXOP3be-GpG-/view?usp=sharing" target="_blank">
   <img src="https://img.shields.io/badge/Download_Model-best.pt-blue?style=for-the-badge&logo=download" alt="Download Custom Model" />
 </a>
 
-*(Replace `URL_TO_YOUR_BEST_PT_FILE` in the `README.md` with your actual Google Drive, Dropbox, or GitHub release link).*
+
 
 ---
 
