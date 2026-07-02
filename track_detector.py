@@ -26,9 +26,10 @@ class TrackDetector:
 
         print("============================================================")
         print("Connecting to Roboflow API for Track Segmentation...")
+        import os
         self.client = InferenceHTTPClient(
             api_url="https://serverless.roboflow.com",
-            api_key="R6kK2KYhsCNkV3nL3r0a"
+            api_key=os.environ.get("ROBOFLOW_API_KEY", "YOUR_API_KEY_HERE")
         )
         print("✅ Roboflow API initialized.")
         print("============================================================")
