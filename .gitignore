@@ -11,6 +11,7 @@ __pycache__/
 *.pt
 *.onnx
 *.weights
+*.env
 
 # Videos / Data
 *.mp4
