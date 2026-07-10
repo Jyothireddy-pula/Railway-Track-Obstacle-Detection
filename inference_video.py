@@ -112,4 +112,4 @@ print("\n" + "=" * 60)
 print("✅ Inference Completed Successfully!")
 print(f"Frames Processed : {frame_number}")
 print(f"Saved Video      : {OUTPUT_VIDEO}")
-print("=" * 60)
+print("=" * 60
