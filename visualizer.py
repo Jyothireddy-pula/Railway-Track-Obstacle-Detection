@@ -233,7 +233,7 @@ def draw_alerts(
 
     # Alert text at bottom center
     (tw, th), _ = cv2.getTextSize(alert_text, cfg.FONT, cfg.FONT_SCALE_LARGE, cfg.FONT_THICKNESS)
-    tx = (w - tw) // 2
+    tx = (w - tw// 2
     ty = h - 40
 
     # Background for readability
